@@ -7,6 +7,6 @@
     "version":  "1.0.0",
     "scripts":  {
                     "lint":  "eslint .",
-                    "test":  "echo \"no test specified\" \u0026\u0026 exit 0"
+                    "test":  "node --test"
                 }
 }
